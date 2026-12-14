@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- HackRF One (0x1d50:0x6089) -->
+    <usb-device vendor-id="7504" product-id="24713" />
+    <!-- HackRF Jawbreaker (0x1d50:0x604b) -->
+    <usb-device vendor-id="7504" product-id="24651" />
+    <!-- rad1o (0x1d50:0xcc15) -->
+    <usb-device vendor-id="7504" product-id="52245" />
+</resources>

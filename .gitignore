@@ -1,0 +1,16 @@
+# Rust build outputs & local toolchain overrides
+/target/
+/.cargo/config.toml
+
+# Packaged binaries & app bundles
+/dist/
+/SDRSweeper.app/
+
+# Android build intermediates & signing key
+/android/build/
+/android/*.keystore
+
+# OS / editor artifacts
+.DS_Store
+*.swp
+*~

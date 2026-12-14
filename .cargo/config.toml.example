@@ -1,0 +1,9 @@
+# Copy to .cargo/config.toml and adjust paths for cross-compilation on your machine.
+
+# [target.x86_64-pc-windows-gnu]
+# linker = "x86_64-w64-mingw32-gcc"
+# ar = "x86_64-w64-mingw32-ar"
+
+# [target.aarch64-linux-android]
+# linker = "/path/to/android-ndk/toolchains/llvm/prebuilt/<host>/bin/aarch64-linux-android29-clang"
+# ar = "/path/to/android-ndk/toolchains/llvm/prebuilt/<host>/bin/llvm-ar"

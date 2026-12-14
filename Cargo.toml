@@ -1,0 +1,30 @@
+[package]
+name = "sdr_sweeper"
+version = "0.1.0"
+edition = "2024"
+authors = ["hjji-DRT <hjji@drtdrone.com>"]
+description = "Wideband RF Spectrum & Waterfall Analyzer for HackRF One and PlutoSDR in Rust + egui"
+license = "MIT"
+repository = "https://github.com/hjji-DRT/SDRSweeper"
+
+[lib]
+name = "sdr_sweeper"
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "sdr_sweeper"
+path = "src/main.rs"
+
+[dependencies]
+egui = "0.38.0"
+egui_plot = "0.39.0"
+nusb = "0.2.9"
+rustfft = "6.4.1"
+
+[target.'cfg(not(target_os = "android"))'.dependencies]
+eframe = "0.38.0"
+
+[target.'cfg(target_os = "android")'.dependencies]
+eframe = { version = "0.38.0", default-features = false, features = ["android-native-activity", "default_fonts", "system_fonts", "wgpu"] }
+winit = { version = "0.30", features = ["android-native-activity"] }
+libc = "0.2"
