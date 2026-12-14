@@ -7,6 +7,14 @@ Rust와 `egui`로 작성된 크로스 플랫폼(macOS, Windows, Android) 광대�
 
 ---
 
+## 개발 배경
+
+현장에서 [pavsa/hackrf-spectrum-analyzer](https://github.com/pavsa/hackrf-spectrum-analyzer)를 실제로 사용하면서 겪었던 불편함(Java/네이티브 라이브러리 의존성, 주파수 대역 확대·이동 조작의 번거로움, FPV VTX 및 주요 국내외 주파수 대역 오버레이 부족, PlutoSDR 미지원, 모바일/태블릿 환경 제약 등)을 해결하기 위해 처음부터 Rust + `egui` 기반으로 새로 제작했습니다.
+
+단일 실행 파일로 즉시 실행되고, 마우스 휠·핀치·드래그만으로 원하는 대역을 빠르게 훑어볼 수 있으며, HackRF One과 PlutoSDR을 하나의 도구에서 동일하게 다루는 것을 목표로 합니다.
+
+---
+
 ## 주요 기능
 
 ### 지원 SDR 하드웨어
