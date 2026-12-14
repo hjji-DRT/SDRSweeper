@@ -3,6 +3,8 @@
 Rust와 `egui`로 작성된 크로스 플랫폼(macOS, Windows, Android) 광대역 RF 스펙트럼 및 워터폴 분석기입니다.  
 외부 C 드라이버 라이브러리(`libhackrf`, `libiio`) 없이 순수 Rust(`nusb`, `TcpStream`, `rustfft`)만으로 **HackRF One**과 **PlutoSDR(ADALM-PLUTO)**을 직접 제어합니다.
 
+![SDRSweeper 5.8G VTX Spectrum and Waterfall](docs/screenshot.png)
+
 ---
 
 ## 주요 기능
